@@ -41,7 +41,7 @@ Jalium.UI.Gallery/
 ## Build & run
 
 Use the .NET 10 SDK and a sibling `Jalium.UI` source checkout on
-`preview-26.11.1`. Build the native payload for the target platform first.
+`v26.11.2`. Build the native payload for the target platform first.
 The complete solution includes platform-specific SDKs; build the entry project
 for your host instead of restoring every platform's workload.
 
